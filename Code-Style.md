@@ -90,7 +90,7 @@ namespace Namespace2
 
 По возможности группируйте реализации интерфейсов вместе. 
 
-[Пример структуры класса](https://github.com/Krasnov-Midnight/Regulatory-Documents/blob/main/Example/ClassOrganization.cs)
+[Пример структуры класса](../blob/main/Example/ClassOrganization.cs)
 
 > [!Note]
 > - MonoBehaviour эвент методы, такие как `OnTriggerEnter`, `OnEnable` и т.п. Ставятся по иерархии выше.  
